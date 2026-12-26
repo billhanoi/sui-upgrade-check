@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://graphql.mainnet.sui.io; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Paste a Sui package ID and see who can still upgrade it.">
+<title>Sui upgrade check: who can change this package?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Who can change this Sui package?</h1>
+  <p>Paste a package ID or a coin type. You get the current holder of its UpgradeCap, or proof that it is gone.</p>
+  <form id="form">
+    <label for="package">Package ID or type</label>
+    <input id="package" autocomplete="off" spellcheck="false" placeholder="0x…" required>
+    <button>Check package</button>
+  </form>
+  <p>Examples:
+    <button type="button" class="link" data-id="0x2c8d603bc51326b8c13cef9dd07031a408a48dddb541963357661df5d3204809">DeepBook v3</button>
+    <button type="button" class="link" data-id="0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC">USDC</button>
+    <button type="button" class="link" data-id="0x06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b">An immutable package</button>
+  </p>
+  <section id="result" aria-live="polite"></section>
+  <footer>Read-only on Sui mainnet. No wallet, no signing. It shows who can upgrade, not whether the code is safe.
+    <a href="https://github.com/billhanoi/sui-upgrade-check">Source and limits</a></footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

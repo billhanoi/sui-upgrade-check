@@ -1,0 +1,10 @@
+{
+  "name": "sui-upgrade-check",
+  "version": "0.1.0",
+  "description": "Read-only check of who can still upgrade a Sui package.",
+  "type": "module",
+  "bin": { "sui-upgrade-check": "cli.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
